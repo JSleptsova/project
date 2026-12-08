@@ -1,0 +1,2 @@
+*/Ext/Template.bin filter=lfs diff=lfs merge=lfs -text
+*/Picture.png filter=lfs diff=lfs merge=lfs -text
