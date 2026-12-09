@@ -74,18 +74,6 @@
 					<Comment/>
 				</Properties>
 			</EnumValue>
-			<EnumValue uuid="e000896a-3c25-4c1b-be7f-f0fe6044f69e">
-				<Properties>
-					<Name>ДополнительныеРасходы</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Дополнительные расходы</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-				</Properties>
-			</EnumValue>
 		</ChildObjects>
 	</Enum>
 </MetaDataObject>

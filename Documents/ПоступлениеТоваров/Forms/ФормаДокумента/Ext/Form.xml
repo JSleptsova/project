@@ -185,6 +185,12 @@
 				</LabelField>
 				<InputField name="ТоварыТовар" id="47">
 					<DataPath>Объект.Товары.Товар</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ТоварыТоварКонтекстноеМеню" id="48"/>

@@ -51,6 +51,12 @@
 		</UsualGroup>
 		<RadioButtonField name="ТипДенежныхСредств" id="7">
 			<DataPath>Объект.ТипДенежныхСредств</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип оплаты</v8:content>
+				</v8:item>
+			</Title>
 			<EditMode>EnterOnInput</EditMode>
 			<RadioButtonType>Tumbler</RadioButtonType>
 			<ChoiceList>
@@ -66,7 +72,12 @@
 					<xr:Presentation/>
 					<xr:CheckState>0</xr:CheckState>
 					<xr:Value xsi:type="FormChoiceListDesTimeValue">
-						<Presentation/>
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Банковская карта</v8:content>
+							</v8:item>
+						</Presentation>
 						<Value xsi:type="xr:DesignTimeRef">Enum.ТипыДенежныхСредств.EnumValue.Безналичные</Value>
 					</xr:Value>
 				</xr:Item>
@@ -127,6 +138,12 @@
 		</InputField>
 		<InputField name="СуммаДокумента" id="28">
 			<DataPath>Объект.СуммаДокумента</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма оплаты</v8:content>
+				</v8:item>
+			</Title>
 			<EditMode>EnterOnInput</EditMode>
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="29"/>
