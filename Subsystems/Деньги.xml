@@ -23,7 +23,6 @@
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.БезналичнаяОплата</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.ОтчетДвижениеНаличныхДенег</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.ОтчетПоБезналичнойОплате</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.МониторРуководителя</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects>

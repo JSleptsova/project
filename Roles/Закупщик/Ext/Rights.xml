@@ -225,13 +225,40 @@
 			<name>View</name>
 			<value>true</value>
 		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.УчетЗатрат.StandardAttribute.Active</name>
 		<right>
 			<name>Edit</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.УчетЗатрат.StandardAttribute.LineNumber</name>
 		<right>
-			<name>TotalsControl</name>
-			<value>true</value>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.УчетЗатрат.StandardAttribute.Recorder</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.УчетЗатрат.StandardAttribute.Period</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.УчетЗатрат.Resource.Сумма</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -249,6 +276,13 @@
 		</right>
 	</object>
 	<object>
+		<name>AccumulationRegister.ТоварыНаСкладах.Resource.Сумма</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Subsystem.Справочники.Subsystem.Продажи</name>
 		<right>
 			<name>View</name>
@@ -256,10 +290,24 @@
 		</right>
 	</object>
 	<object>
+		<name>AccumulationRegister.ТоварыНаСкладах.Resource.Количество</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Subsystem.Справочники</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.ТоварыНаСкладах.Dimension.Склад</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -287,13 +335,40 @@
 			<name>View</name>
 			<value>true</value>
 		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.ТоварыНаСкладах.StandardAttribute.RecordType</name>
 		<right>
 			<name>Edit</name>
-			<value>true</value>
+			<value>false</value>
 		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.ТоварыНаСкладах.StandardAttribute.Active</name>
 		<right>
-			<name>TotalsControl</name>
-			<value>true</value>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.ТоварыНаСкладах.StandardAttribute.LineNumber</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.ТоварыНаСкладах.StandardAttribute.Recorder</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.ТоварыНаСкладах.StandardAttribute.Period</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -447,6 +522,13 @@
 		</right>
 	</object>
 	<object>
+		<name>AccumulationRegister.УчетЗатрат.Dimension.СтатьяЗатрат</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Subsystem.Справочники.Subsystem.Деньги</name>
 		<right>
 			<name>View</name>
@@ -470,6 +552,13 @@
 		<right>
 			<name>Edit</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.ТоварыНаСкладах.Dimension.Номенклатура</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>

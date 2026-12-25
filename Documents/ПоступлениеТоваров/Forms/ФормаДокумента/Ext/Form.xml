@@ -288,23 +288,6 @@
 			</UseAlways>
 		</Attribute>
 	</Attributes>
-	<Commands>
-		<Command name="ТоварыНоменклатураПриИзменении" id="1">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Товары номенклатура при изменении</v8:content>
-				</v8:item>
-			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Товары номенклатура при изменении</v8:content>
-				</v8:item>
-			</ToolTip>
-			<Action>ТоварыНоменклатураПриИзменении</Action>
-		</Command>
-	</Commands>
 	<CommandInterface>
 		<NavigationPanel>
 			<Item>
