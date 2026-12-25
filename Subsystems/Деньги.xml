@@ -14,10 +14,16 @@
 			<IncludeInCommandInterface>true</IncludeInCommandInterface>
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
-			<Picture/>
+			<Picture>
+				<xr:Ref>CommonPicture.Деньги</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ДенежныеСредства</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.БезналичнаяОплата</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ОтчетДвижениеНаличныхДенег</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ОтчетПоБезналичнойОплате</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.МониторРуководителя</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects>

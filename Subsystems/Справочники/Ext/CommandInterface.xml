@@ -85,5 +85,7 @@
 	<SubsystemsOrder>
 		<Subsystem>Subsystem.Справочники.Subsystem.Персонал</Subsystem>
 		<Subsystem>Subsystem.Справочники.Subsystem.Продажи</Subsystem>
+		<Subsystem>Subsystem.Справочники.Subsystem.Покупки</Subsystem>
+		<Subsystem>Subsystem.Справочники.Subsystem.Деньги</Subsystem>
 	</SubsystemsOrder>
 </CommandInterface>

@@ -4,6 +4,10 @@
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
 	<ChildItems>
 		<UsualGroup name="НомерДата" id="44">
 			<Title>
@@ -123,13 +127,41 @@
 				</UsualGroup>
 			</ChildItems>
 		</UsualGroup>
-		<InputField name="ДатаЗаписи" id="13">
-			<DataPath>Объект.ДатаЗаписи</DataPath>
-			<EditMode>EnterOnInput</EditMode>
-			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-			<ContextMenu name="ДатаЗаписиКонтекстноеМеню" id="14"/>
-			<ExtendedTooltip name="ДатаЗаписиРасширеннаяПодсказка" id="15"/>
-		</InputField>
+		<UsualGroup name="ДатаНачалаОкончанияЗаписи" id="63">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата начала окончания записи</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата начала окончания записи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ДатаНачалаОкончанияЗаписиРасширеннаяПодсказка" id="64"/>
+			<ChildItems>
+				<InputField name="ДатаЗаписи" id="13">
+					<DataPath>Объект.ДатаЗаписи</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаЗаписиКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ДатаЗаписиРасширеннаяПодсказка" id="15"/>
+					<Events>
+						<Event name="OnChange">ДатаЗаписиПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ДатаОкончанияЗаписи" id="65">
+					<DataPath>Объект.ДатаОкончанияЗаписи</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаОкончанияЗаписиКонтекстноеМеню" id="66"/>
+					<ExtendedTooltip name="ДатаОкончанияЗаписиРасширеннаяПодсказка" id="67"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
 		<Table name="Услуги" id="22">
 			<Representation>List</Representation>
 			<Footer>true</Footer>
@@ -165,6 +197,9 @@
 				<ContextMenu name="УслугиУправлениеПоискомКонтекстноеМеню" id="33"/>
 				<ExtendedTooltip name="УслугиУправлениеПоискомРасширеннаяПодсказка" id="34"/>
 			</SearchControlAddition>
+			<Events>
+				<Event name="OnChange">УслугиПриИзменении</Event>
+			</Events>
 			<ChildItems>
 				<LabelField name="УслугиНомерСтроки" id="35">
 					<DataPath>Объект.Услуги.LineNumber</DataPath>

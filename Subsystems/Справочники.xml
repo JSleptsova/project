@@ -14,7 +14,10 @@
 			<IncludeInCommandInterface>true</IncludeInCommandInterface>
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
-			<Picture/>
+			<Picture>
+				<xr:Ref>CommonPicture.Справочники</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Контрагенты</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ДоговорыКонтрагентов</xr:Item>
@@ -30,6 +33,8 @@
 			<Subsystem>Персонал</Subsystem>
 			<Subsystem>Продажи</Subsystem>
 			<Subsystem>Покупки</Subsystem>
+			<Subsystem>Деньги</Subsystem>
+			<Subsystem>Настройки</Subsystem>
 		</ChildObjects>
 	</Subsystem>
 </MetaDataObject>

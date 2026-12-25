@@ -49,7 +49,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor>Слепцова Юлия</Vendor>
-			<Version>4.0.0.1</Version>
+			<Version>5.0.0.1</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
@@ -232,7 +232,7 @@
 			<AllowedIncomingShareRequestTypes/>
 			<MainClientApplicationWindowMode>Normal</MainClientApplicationWindowMode>
 			<DefaultInterface/>
-			<DefaultStyle/>
+			<DefaultStyle>Style.ГрумингСалон</DefaultStyle>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation/>
 			<DetailedInformation/>
@@ -256,15 +256,30 @@
 			<Subsystem>Персонал</Subsystem>
 			<Subsystem>Настройки</Subsystem>
 			<Subsystem>Деньги</Subsystem>
+			<Style>ГрумингСалон</Style>
+			<CommonPicture>БизнесПроцессы</CommonPicture>
+			<CommonPicture>БухгалтерскийУчет</CommonPicture>
+			<CommonPicture>Главное</CommonPicture>
+			<CommonPicture>Деньги</CommonPicture>
+			<CommonPicture>Настройки</CommonPicture>
+			<CommonPicture>Покупки</CommonPicture>
+			<CommonPicture>Персонал</CommonPicture>
+			<CommonPicture>Продажи</CommonPicture>
+			<CommonPicture>Справочники</CommonPicture>
 			<SessionParameter>ТекущийПользователь</SessionParameter>
 			<Role>ПолныеПрава</Role>
 			<Role>ПолныеПраваБезДобавленияПользователей</Role>
+			<Role>Руководитель</Role>
+			<Role>Администратор</Role>
+			<Role>Закупщик</Role>
 			<CommonModule>РаботаСТабличнымиЧастямиКлиент</CommonModule>
 			<CommonModule>РаботаСЦенамиСервер</CommonModule>
 			<FunctionalOption>ИспользоватьСклады</FunctionalOption>
 			<DefinedType>ФинансовыеДанные</DefinedType>
 			<CommandGroup>Настройки</CommandGroup>
 			<Constant>ИспользоватьСклады</Constant>
+			<Constant>НачалоРабочегоДня</Constant>
+			<Constant>ОкончаниеРабочегоДня</Constant>
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>ДоговорыКонтрагентов</Catalog>
 			<Catalog>Организации</Catalog>
@@ -296,6 +311,10 @@
 			<Enum>ВидыОперацийРасходаДенег</Enum>
 			<Report>ТоварыНаСкладах</Report>
 			<Report>ОтчетПоПрибыли</Report>
+			<Report>ОтчетДвижениеНаличныхДенег</Report>
+			<Report>ОтчетПоБезналичнойОплате</Report>
+			<DataProcessor>МониторРуководителя</DataProcessor>
+			<DataProcessor>ПланированиеЗагрузкиСотрудников</DataProcessor>
 			<InformationRegister>ЦеныНоменклатуры</InformationRegister>
 			<AccumulationRegister>ТоварыНаСкладах</AccumulationRegister>
 			<AccumulationRegister>Продажи</AccumulationRegister>
