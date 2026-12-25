@@ -56,7 +56,9 @@
 					<v8:content>Группа числовые показатели</v8:content>
 				</v8:item>
 			</ToolTip>
+			<HorizontalStretch>true</HorizontalStretch>
 			<Group>AlwaysHorizontal</Group>
+			<HorizontalAlign>Center</HorizontalAlign>
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ГруппаЧисловыеПоказателиРасширеннаяПодсказка" id="4"/>
 			<ChildItems>
@@ -75,12 +77,15 @@
 					</ToolTip>
 					<Width>25</Width>
 					<Height>8</Height>
+					<HorizontalStretch>true</HorizontalStretch>
 					<Group>Vertical</Group>
 					<ShowTitle>false</ShowTitle>
 					<BackColor>style:ToolTipBackColor</BackColor>
 					<ExtendedTooltip name="ГруппаЧисловыеПоказателиВыручкаРасширеннаяПодсказка" id="9"/>
 					<ChildItems>
 						<LabelDecoration name="ДекорацияВыручка" id="16">
+							<Width>25</Width>
+							<HorizontalStretch>true</HorizontalStretch>
 							<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
 							<Title formatted="false">
 								<v8:item>
@@ -89,6 +94,7 @@
 								</v8:item>
 							</Title>
 							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+							<HorizontalAlign>Center</HorizontalAlign>
 							<ContextMenu name="ДекорацияВыручкаКонтекстноеМеню" id="17"/>
 							<ExtendedTooltip name="ДекорацияВыручкаРасширеннаяПодсказка" id="18"/>
 						</LabelDecoration>
@@ -97,6 +103,7 @@
 							<TitleLocation>None</TitleLocation>
 							<HorizontalAlign>Center</HorizontalAlign>
 							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+							<HorizontalStretch>true</HorizontalStretch>
 							<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
 							<ContextMenu name="ВыручкаЧислоКонтекстноеМеню" id="20"/>
 							<ExtendedTooltip name="ВыручкаЧислоРасширеннаяПодсказка" id="21"/>
@@ -118,12 +125,14 @@
 					</ToolTip>
 					<Width>25</Width>
 					<Height>8</Height>
+					<HorizontalStretch>true</HorizontalStretch>
 					<Group>Vertical</Group>
 					<ShowTitle>false</ShowTitle>
 					<BackColor>style:ToolTipBackColor</BackColor>
 					<ExtendedTooltip name="ГруппаЧисловыеПоказателиСреднийЧекРасширеннаяПодсказка" id="11"/>
 					<ChildItems>
 						<LabelDecoration name="ДекорацияСреднийЧек" id="22">
+							<HorizontalStretch>true</HorizontalStretch>
 							<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
 							<Title formatted="false">
 								<v8:item>
@@ -132,6 +141,7 @@
 								</v8:item>
 							</Title>
 							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+							<HorizontalAlign>Center</HorizontalAlign>
 							<ContextMenu name="ДекорацияСреднийЧекКонтекстноеМеню" id="23"/>
 							<ExtendedTooltip name="ДекорацияСреднийЧекРасширеннаяПодсказка" id="24"/>
 						</LabelDecoration>
@@ -140,6 +150,8 @@
 							<TitleLocation>None</TitleLocation>
 							<HorizontalAlign>Center</HorizontalAlign>
 							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+							<Width>25</Width>
+							<HorizontalStretch>true</HorizontalStretch>
 							<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
 							<ContextMenu name="СреднийЧекКонтекстноеМеню" id="26"/>
 							<ExtendedTooltip name="СреднийЧекРасширеннаяПодсказка" id="27"/>
@@ -161,6 +173,7 @@
 					</ToolTip>
 					<Width>25</Width>
 					<Height>8</Height>
+					<HorizontalStretch>true</HorizontalStretch>
 					<GroupHorizontalAlign>Center</GroupHorizontalAlign>
 					<Group>Vertical</Group>
 					<ShowTitle>false</ShowTitle>
@@ -168,6 +181,8 @@
 					<ExtendedTooltip name="ГруппаЧисловыеПоказателиВсегоЗаписейРасширеннаяПодсказка" id="13"/>
 					<ChildItems>
 						<LabelDecoration name="ДекорацияВсегоЗаписей" id="28">
+							<Width>25</Width>
+							<HorizontalStretch>true</HorizontalStretch>
 							<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
 							<Title formatted="false">
 								<v8:item>
@@ -176,6 +191,7 @@
 								</v8:item>
 							</Title>
 							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+							<HorizontalAlign>Center</HorizontalAlign>
 							<ContextMenu name="ДекорацияВсегоЗаписейКонтекстноеМеню" id="29"/>
 							<ExtendedTooltip name="ДекорацияВсегоЗаписейРасширеннаяПодсказка" id="30"/>
 						</LabelDecoration>
@@ -184,6 +200,7 @@
 							<TitleLocation>None</TitleLocation>
 							<HorizontalAlign>Center</HorizontalAlign>
 							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+							<HorizontalStretch>true</HorizontalStretch>
 							<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
 							<ContextMenu name="ВсегоЗаписейКонтекстноеМеню" id="35"/>
 							<ExtendedTooltip name="ВсегоЗаписейРасширеннаяПодсказка" id="36"/>
@@ -205,12 +222,14 @@
 					</ToolTip>
 					<Width>25</Width>
 					<Height>8</Height>
+					<HorizontalStretch>true</HorizontalStretch>
 					<Group>Vertical</Group>
 					<ShowTitle>false</ShowTitle>
 					<BackColor>style:ToolTipBackColor</BackColor>
 					<ExtendedTooltip name="ГруппаЧисловыеПоказателиЗавершенныхРасширеннаяПодсказка" id="15"/>
 					<ChildItems>
 						<LabelDecoration name="ДекорацияЗавершенных" id="37">
+							<HorizontalStretch>true</HorizontalStretch>
 							<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
 							<Title formatted="false">
 								<v8:item>
@@ -219,6 +238,7 @@
 								</v8:item>
 							</Title>
 							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+							<HorizontalAlign>Center</HorizontalAlign>
 							<ContextMenu name="ДекорацияЗавершенныхКонтекстноеМеню" id="38"/>
 							<ExtendedTooltip name="ДекорацияЗавершенныхРасширеннаяПодсказка" id="39"/>
 						</LabelDecoration>
@@ -227,6 +247,7 @@
 							<TitleLocation>None</TitleLocation>
 							<HorizontalAlign>Center</HorizontalAlign>
 							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+							<HorizontalStretch>true</HorizontalStretch>
 							<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
 							<ContextMenu name="ЗавершенныхКонтекстноеМеню" id="32"/>
 							<ExtendedTooltip name="ЗавершенныхРасширеннаяПодсказка" id="33"/>
@@ -478,7 +499,7 @@
 				<d4p1:realPointCount>0</d4p1:realPointCount>
 				<d4p1:curSeries>-1</d4p1:curSeries>
 				<d4p1:curPoint>0</d4p1:curPoint>
-				<d4p1:chartType>Pie</d4p1:chartType>
+				<d4p1:chartType>Pie3D</d4p1:chartType>
 				<d4p1:circleLabelType>None</d4p1:circleLabelType>
 				<d4p1:labelsDelimiter>, </d4p1:labelsDelimiter>
 				<d4p1:labelsLocation>Auto</d4p1:labelsLocation>
@@ -556,7 +577,7 @@
 				<d4p1:dtKeys>true</d4p1:dtKeys>
 				<d4p1:paletteKind>Auto</d4p1:paletteKind>
 				<d4p1:animation>Auto</d4p1:animation>
-				<d4p1:rebuildTime>4438488</d4p1:rebuildTime>
+				<d4p1:rebuildTime>7993337</d4p1:rebuildTime>
 				<d4p1:isTransposed>false</d4p1:isTransposed>
 				<d4p1:autoTransposition>false</d4p1:autoTransposition>
 				<d4p1:legendScrollEnable>false</d4p1:legendScrollEnable>
