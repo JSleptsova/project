@@ -311,7 +311,7 @@
 			<Enum>ВидыОперацийРасходаДенег</Enum>
 			<Report>ТоварыНаСкладах</Report>
 			<Report>ОтчетПоПрибыли</Report>
-			<Report>ОтчетДвижениеНаличныхДенег</Report>
+			<Report>ДвижениеНаличныхДенег</Report>
 			<Report>ОтчетПоБезналичнойОплате</Report>
 			<DataProcessor>МониторРуководителя</DataProcessor>
 			<DataProcessor>ПланированиеЗагрузкиСотрудников</DataProcessor>

@@ -21,7 +21,7 @@
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ДенежныеСредства</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.БезналичнаяОплата</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Report.ОтчетДвижениеНаличныхДенег</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ДвижениеНаличныхДенег</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.ОтчетПоБезналичнойОплате</xr:Item>
 			</Content>
 		</Properties>
