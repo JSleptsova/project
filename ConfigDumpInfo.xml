@@ -190,7 +190,7 @@
 		<Metadata name="Document.ЗаписьКлиента.Form.ФормаСписка" id="641300c3-4558-4dbf-8c4d-4b5f2135a832" configVersion="d3d7ec93eba9b7478ea6cb215a443f0300000000"/>
 		<Metadata name="Document.ЗаписьКлиента.Form.ФормаСписка.Form" id="641300c3-4558-4dbf-8c4d-4b5f2135a832.0" configVersion="fb8b3a7e84b0f74da8ce60d799c5edc000000000"/>
 		<Metadata name="Document.ЗаписьКлиента.ObjectModule" id="29419cef-d75a-4fc3-aca8-4d72b94141c6.0" configVersion="6da2e01b96a1f047ae34929af474dd8f00000000"/>
-		<Metadata name="Document.ПоступлениеДенежныхСредств" id="54bdd4af-6553-4cd8-8b6b-fd4df4d1bbbb" configVersion="b780b342974f6f49b5c1dab2d074768b00000000">
+		<Metadata name="Document.ПоступлениеДенежныхСредств" id="54bdd4af-6553-4cd8-8b6b-fd4df4d1bbbb" configVersion="06ece09c37349845bf322166056a4d0000000000">
 			<Metadata name="Document.ПоступлениеДенежныхСредств.Attribute.Комментарий" id="1c9134da-fc31-4a35-bccb-820a8cb96d41"/>
 			<Metadata name="Document.ПоступлениеДенежныхСредств.Attribute.ВидОперации" id="320afc94-9e97-4fc1-be93-6d2fa00a4ce8"/>
 			<Metadata name="Document.ПоступлениеДенежныхСредств.Attribute.ДокументОснование" id="58b5a8ae-4b92-41c4-bd99-b1d4a6e79cc0"/>
@@ -202,11 +202,11 @@
 			<Metadata name="Document.ПоступлениеДенежныхСредств.Attribute.ДоговорКонтрагента" id="dab354a9-aff8-4011-97c8-4c830c9f9eac"/>
 			<Metadata name="Document.ПоступлениеДенежныхСредств.Attribute.ТипДенежныхСредств" id="f6511fa8-c453-4ab9-9fc7-8490a3ac9268"/>
 		</Metadata>
-		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаДокумента" id="33377144-a5eb-4f87-9fac-c358e7f6c129" configVersion="e7f3ac858a1aab43aa0b227c09c4c43800000000"/>
-		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаДокумента.Form" id="33377144-a5eb-4f87-9fac-c358e7f6c129.0" configVersion="fab166c2b908c04aa75b621bd214405400000000"/>
+		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаДокумента" id="33377144-a5eb-4f87-9fac-c358e7f6c129" configVersion="cff6445215cf3144bf8dd9b9a619204b00000000"/>
+		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаДокумента.Form" id="33377144-a5eb-4f87-9fac-c358e7f6c129.0" configVersion="6400359d883cb7499fae3bfc09becd2900000000"/>
 		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаСписка" id="4798d230-d4cf-4003-8a3a-e3c9374d6b1c" configVersion="b7910f497ee15c4b98935cc127c6e37600000000"/>
 		<Metadata name="Document.ПоступлениеДенежныхСредств.Form.ФормаСписка.Form" id="4798d230-d4cf-4003-8a3a-e3c9374d6b1c.0" configVersion="de59567f38b09d4d9638da086bd3de5b00000000"/>
-		<Metadata name="Document.ПоступлениеДенежныхСредств.ObjectModule" id="54bdd4af-6553-4cd8-8b6b-fd4df4d1bbbb.0" configVersion="ca7fbaa95edf084fab1eef234a9e338300000000"/>
+		<Metadata name="Document.ПоступлениеДенежныхСредств.ObjectModule" id="54bdd4af-6553-4cd8-8b6b-fd4df4d1bbbb.0" configVersion="4a516227b9408548b3b3f113fd17551e00000000"/>
 		<Metadata name="Document.ПоступлениеТоваров" id="d3038eb9-7bf2-4d69-95b1-0deca04727f5" configVersion="509b91cee218214da344f07c2f19ce0c00000000">
 			<Metadata name="Document.ПоступлениеТоваров.Attribute.ВходящаяДата" id="23a3bb06-d738-4a92-8f34-b26579b37ea6"/>
 			<Metadata name="Document.ПоступлениеТоваров.Attribute.Ответственный" id="364f2346-811d-4883-8955-3001b86aa501"/>
